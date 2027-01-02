@@ -1,45 +1,46 @@
 <img width="1280" height="640" alt="Antisocial" src="https://github.com/user-attachments/assets/04f4cd2b-73fb-41cd-8595-cff520b8a09d" />
 
-## Tu ouvres, tu appuies, tu découvres
+**English** · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md)
 
-Une appli pour découvrir des choses au hasard, sans réseau social autour. Ça te plaît, tu le gardes dans tes favoris. Sinon, tu appuies encore.
+## Open it, tap, discover
 
-Pour ceux qui en ont marre de scroller, des disputes en commentaires et des algorithmes qui choisissent à leur place.
+An app for discovering things at random, with no social network around it. If you like it, save it to your favourites. If not, tap again.
 
-## [Télécharger la dernière version](https://github.com/igwanesoft/antisocial/releases/latest)
+For anyone tired of scrolling, of arguments in the comments and of algorithms choosing for them.
 
-- **Téléphone ou tablette** : le fichier `Antisocial-` suivi du numéro
-- **Télé ou box Android TV** : le fichier `Antisocial-TV-` suivi du numéro
+## [Download the latest version](https://github.com/igwanesoft/antisocial/releases/latest)
 
-Ouvre le fichier et accepte l'installation. Il faut Android 5 ou plus récent et une connexion Internet.
+- **Phone or tablet**: the file named `Antisocial-` followed by the number
+- **TV or Android TV box**: the file named `Antisocial-TV-` followed by the number
 
-## Les 12 modules
+Open the file and accept the installation. You need Android 5 or later and an Internet connection.
 
-**À écouter**
-- **Galène** : des radios du monde entier
-- **Mélodé** : de la musique
-- **Ouïe-dire** : des podcasts
+## The 12 modules
 
-**À regarder**
-- **Bobine** : des films
-- **Zapette** : des vidéos courtes
-- **Mire** : des chaînes de télé en direct
-- **Lucarne** : des webcams
-- **Vernissage** : des œuvres d'art et des photos
+**To listen**
+- **Galène**: radio stations from all over the world
+- **Mélodé**: music
+- **Ouïe-dire**: podcasts
 
-**À lire, à jouer, à explorer**
-- **Manchette** : des articles de presse
-- **Lecture** : des BD, des contes, des poèmes
-- **Récré** : des jeux
-- **Trébuche** : des sites web
+**To watch**
+- **Bobine**: films
+- **Zapette**: short videos
+- **Mire**: live TV channels
+- **Lucarne**: webcams
+- **Vernissage**: works of art and photos
 
-## Bon à savoir
+**To read, play and explore**
+- **Manchette**: press articles
+- **Lecture**: comics, tales, poems
+- **Récré**: games
+- **Trébuche**: websites
 
-- Gratuit, sans compte, et l'appli n'ajoute aucune pub.
-- Des sources légales, avec les auteurs cités et le lien d'origine.
-- En français, anglais, allemand, espagnol et italien.
-- Un problème, une idée ? igwanesoft+bugs@proton.me
+## Good to know
 
-## La vidéo
+- Free, no account, and the app adds no ads.
+- Legal sources, with authors credited and a link to the original.
+- In 9 languages: English, French, German, Spanish, Italian, Portuguese, Dutch, Polish and Turkish. The app follows the language of your phone.
+- A problem, an idea? igwanesoft+bugs@proton.me
 
-https://github.com/user-attachments/assets/1a09995c-53b0-4480-8339-d42f335c499b
+## Video
+
